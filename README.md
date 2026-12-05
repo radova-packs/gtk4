@@ -16,7 +16,7 @@ GTK4 is a modern, GPU-accelerated graphical user interface toolkit available dir
 | Repository     | base                                                                                            |     |
 | Upstream       | https://www.gtk.org/                                                                            |     |
 | License(s)     | LGPL-2.1-or-later                                                                               |     |
-| Maintainers    | Almuhdil Karim, Kautsar                                                                         |     |
+| Maintainers    | Al Muhdil Karim, Suyuthi Al Kautsar                                                             |     |
 | Package Size   | 9.5 MB                                                                                          |     |
 | Installed Sise | 54.1 MB                                                                                         |     |
 | Last Buid      |                                                                                                 |     |
