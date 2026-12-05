@@ -6,22 +6,22 @@
 
 GTK4 is a modern, GPU-accelerated graphical user interface toolkit available directly in Radova Linux. Built with C, the GTK Scene Kit (GSK), and Pango using Vulkan and OpenGL rendering backends, it provides modern widgets, CSS-based theming, fluid animations, built-in media playback, accessibility features, multi-language bindings, and Wayland-first display integration for desktop environments and applications like GNOME and the libadwaita ecosystem.
 
-[!See Documentation]( https://packer.radova/package-name )
+[!See Documentation]( https://packer.radova/gtk4 )
 
 # Metadata
 
-| Meta           | Description                                                                                     |     |
-| -------------- | ----------------------------------------------------------------------------------------------- | --- |
-| Architecture   | [x86_64](https://archlinux.org/packages/?arch=x86_64 "Browse packages for x86_64 architecture") |     |
-| Repository     | base                                                                                            |     |
-| Upstream       | https://www.gtk.org/                                                                            |     |
-| License(s)     | LGPL-2.1-or-later                                                                               |     |
-| Maintainers    | Al Muhdil Karim, Suyuthi Al Kautsar                                                             |     |
-| Package Size   | 9.5 MB                                                                                          |     |
-| Installed Sise | 54.1 MB                                                                                         |     |
-| Last Buid      |                                                                                                 |     |
-| Signature Date |                                                                                                 |     |
-| Last Updated   |                                                                                                 |     |
+| Meta           | Description                                                                                     |     
+| -------------- | ----------------------------------------------------------------------------------------------- | 
+| Architecture   | [x86_64](https://archlinux.org/packages/?arch=x86_64 "Browse packages for x86_64 architecture") |    
+| Repository     | base                                                                                            |    
+| Upstream       | https://www.gtk.org/                                                                            |     
+| License(s)     |                                                                                           |     |
+| Maintainers    | Al Muhdil Karim, Suyuthi Al Kautsar                                                             |     
+| Package Size   | 9.5 MB                                                                                          |     
+| Installed Sise | 54.1 MB                                                                                         |     
+| Last Buid      |                                                                                                 |     
+| Signature Date |                                                                                                 |     
+| Last Updated   |                                                                                                 |     
  
 
 | Dependencies           | Make Dependencies     | Optional Dependencies | Check Dependencies | Required By                            |
